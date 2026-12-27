@@ -9,7 +9,7 @@
 
 # ---- Tooling: Bun (Debian) installs the workspace and builds @lazyit/shared ----
 # oven/bun:1.4.2
-FROM oven/bun:1.4.2@sha256:9114c058aeae42162ee16dd5084b95fe9473970bb6bcb5b232ab1630f0546895 AS builder
+FROM oven/bun:1.5.0@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS builder
 WORKDIR /app
 
 COPY package.json bun.lock ./
